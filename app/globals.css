@@ -3,6 +3,7 @@
 :root {
   --background: #ffffff;
   --foreground: #18181b;
+<<<<<<< HEAD
   --paper: #ffffff;
   --ink: #18181b;
   --ink-dim: #71717a;
@@ -16,6 +17,8 @@
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
   --ease-quad: cubic-bezier(0.25, 0.46, 0.45, 0.94);
   --radius: 9999px;
+=======
+>>>>>>> c56ad30530253e6a87e87bac195f7471aa6393ac
 }
 
 @theme inline {
@@ -38,6 +41,7 @@ body {
 .font-script {
   font-family: var(--font-script);
 }
+<<<<<<< HEAD
 
 /* Header styles inspired by ryoku.dev */
 .hdr {
@@ -399,3 +403,5 @@ body {
     height: 50px;
   }
 }
+=======
+>>>>>>> c56ad30530253e6a87e87bac195f7471aa6393ac

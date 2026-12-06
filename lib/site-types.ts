@@ -17,8 +17,11 @@ export type SiteConfig = {
     cvUrl: string;
   };
   social: {
+<<<<<<< HEAD
     website: string;
     email: string;
+=======
+>>>>>>> c56ad30530253e6a87e87bac195f7471aa6393ac
     github: string;
     instagram: string;
     linkedin: string;

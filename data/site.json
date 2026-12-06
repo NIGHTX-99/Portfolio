@@ -1,6 +1,10 @@
 {
   "hero": {
+<<<<<<< HEAD
     "greeting": "Cybersecurity & Artist",
+=======
+    "greeting": "Hello, I'm",
+>>>>>>> c56ad30530253e6a87e87bac195f7471aa6393ac
     "nameLine1": "AASHUTOSH",
     "nameLine2": "CHAUDHARY",
     "backgroundImage": "/hero/reveal.png",
@@ -11,8 +15,11 @@
     "cvUrl": "/cv.pdf"
   },
   "social": {
+<<<<<<< HEAD
     "website": "https://aashutosh.dev",
     "email": "mailto:hello@aashutosh.dev",
+=======
+>>>>>>> c56ad30530253e6a87e87bac195f7471aa6393ac
     "github": "https://github.com/",
     "instagram": "https://instagram.com/",
     "linkedin": "https://linkedin.com/in/"

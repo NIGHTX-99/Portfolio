@@ -41,8 +41,11 @@ export function isSiteConfig(value: unknown): value is SiteConfig {
     typeof v.hero?.revealSeed === "number" &&
     typeof v.contact?.email === "string" &&
     typeof v.contact?.cvUrl === "string" &&
+<<<<<<< HEAD
     typeof v.social?.website === "string" &&
     typeof v.social?.email === "string" &&
+=======
+>>>>>>> c56ad30530253e6a87e87bac195f7471aa6393ac
     typeof v.social?.github === "string" &&
     typeof v.social?.instagram === "string" &&
     typeof v.social?.linkedin === "string" &&
