@@ -10,14 +10,8 @@
   },
   "dependencies": {
     "@ridemountainpig/svgl-react": "^1.0.18",
-<<<<<<< HEAD
-    "lucide-react": "^1.87.0",
     "motion": "^14.6.0",
     "next": "16.5.0",
-=======
-    "motion": "^14.6.0",
-    "next": "16.4.3",
->>>>>>> c56ad30530253e6a87e87bac195f7471aa6393ac
     "react": "19.3.0",
     "react-dom": "19.3.0",
     "react-icons": "^5.7.0"
