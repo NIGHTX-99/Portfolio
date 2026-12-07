@@ -71,6 +71,11 @@ const PROCESS_STEPS: ProcessStep[] = [
   },
 ];
 
+const PULSE = 5; // seconds per dot loop — slow, deliberate flow
+const DOT_DELAY = 2.6; // wait for the line draw-in to finish
+// When (as a fraction of the loop) the dot reaches each icon center, accounting for the dot's easeInOut motion
+const PASS = [0, 0.437, 0.563, 1];
+
 export function ProcessSection() {
   return (
     <section className="bg-[#f8f5f0] px-6 py-10 sm:px-10 md:px-16 lg:px-24">
@@ -107,19 +112,65 @@ export function ProcessSection() {
               <div className="h-[1px] bg-zinc-200 flex-grow" />
             </div>
 
-            <div className="grid grid-cols-1 sm:grid-cols-4 gap-4 relative">
-              {PROCESS_STEPS.map((step, i) => (
-                <div key={i} className="relative z-10 flex flex-col items-center text-center space-y-2">
-                  <div className="h-16 w-16 rounded-xl bg-white border border-zinc-100 shadow-sm flex items-center justify-center transition-all hover:shadow-md">
-                    {step.icon}
-                  </div>
-                  <div className="space-y-0.5">
-                    <span className="block text-sm font-bold text-zinc-900">{step.number}</span>
-                    <h3 className="text-[9px] font-bold text-zinc-900 tracking-wider uppercase">{step.title}</h3>
-                    <p className="text-[9px] text-zinc-500 leading-relaxed px-1 max-w-[100px]">{step.description}</p>
-                  </div>
+            <div className="relative">
+              {/* Connector line — spans only between the first and last icon centers */}
+              <div
+                className="pointer-events-none absolute top-8 hidden sm:block"
+                style={{ left: "12.5%", right: "12.5%" }}
+                aria-hidden="true"
+              >
+                <div className="h-[3px] w-full overflow-hidden rounded-full bg-[#e8e5df]">
+                  <motion.div
+                    initial={{ scaleX: 0 }}
+                    whileInView={{ scaleX: 1 }}
+                    viewport={{ once: true }}
+                    transition={{ duration: 2.2, ease: "easeInOut" }}
+                    className="h-full origin-left rounded-full bg-zinc-900"
+                  />
                 </div>
-              ))}
+                <motion.div
+                  initial={false}
+                  animate={{ left: ["0%", "100%"], opacity: [0, 1, 1, 0] }}
+                  transition={{ duration: PULSE, repeat: Infinity, ease: "easeInOut", delay: DOT_DELAY }}
+                  className="absolute top-1/2 h-2.5 w-2.5 -translate-y-1/2 rounded-full bg-zinc-900 shadow-[0_0_8px_rgba(24,24,27,0.5)]"
+                />
+              </div>
+
+              <div className="relative z-10 grid grid-cols-1 sm:grid-cols-4 gap-4">
+                {PROCESS_STEPS.map((step, i) => {
+                  // Nudge the icon up just as the dot reaches it
+                  const at = PASS[i];
+                  const w = 0.07;
+                  const a = Math.max(0.001, at - w);
+                  const c = Math.min(0.999, at + w);
+                  const iconAnim = {
+                    y: [0, 0, -5, 0, 0],
+                    transition: {
+                      duration: PULSE,
+                      repeat: Infinity,
+                      ease: "easeInOut" as const,
+                      delay: DOT_DELAY,
+                      times: [0, a, at, c, 1],
+                    },
+                  };
+                  return (
+                    <div key={i} className="relative z-10 flex flex-col items-center text-center space-y-2">
+                      <motion.div
+                        animate={iconAnim}
+                        initial={false}
+                        className="h-16 w-16 rounded-xl bg-white border border-zinc-100 shadow-sm flex items-center justify-center transition-all hover:shadow-md"
+                      >
+                        {step.icon}
+                      </motion.div>
+                      <div className="space-y-0.5">
+                        <span className="block text-sm font-bold text-zinc-900">{step.number}</span>
+                        <h3 className="text-[9px] font-bold text-zinc-900 tracking-wider uppercase">{step.title}</h3>
+                        <p className="text-[9px] text-zinc-500 leading-relaxed px-1 max-w-[100px]">{step.description}</p>
+                      </div>
+                    </div>
+                  );
+                })}
+              </div>
             </div>
           </div>
         </div>

@@ -4,6 +4,12 @@ export type TimelineEntry = {
   period: string;
 };
 
+export type HeroStat = {
+  label: string;
+  value: string;
+  icon: "people" | "play";
+};
+
 export type SiteConfig = {
   hero: {
     greeting: string;
@@ -11,17 +17,15 @@ export type SiteConfig = {
     nameLine2: string;
     backgroundImage: string;
     revealSeed: number;
+    profileImage: string;
+    role: string;
+    heroStats: HeroStat[];
   };
   contact: {
     email: string;
     cvUrl: string;
   };
   social: {
-<<<<<<< HEAD
-    website: string;
-    email: string;
-=======
->>>>>>> c56ad30530253e6a87e87bac195f7471aa6393ac
     github: string;
     instagram: string;
     linkedin: string;

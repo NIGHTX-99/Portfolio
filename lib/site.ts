@@ -37,15 +37,13 @@ export function isSiteConfig(value: unknown): value is SiteConfig {
     typeof v.hero?.greeting === "string" &&
     typeof v.hero?.nameLine1 === "string" &&
     typeof v.hero?.nameLine2 === "string" &&
+    typeof v.hero?.profileImage === "string" &&
+    typeof v.hero?.role === "string" &&
+    Array.isArray(v.hero?.heroStats) &&
     typeof v.hero?.backgroundImage === "string" &&
     typeof v.hero?.revealSeed === "number" &&
     typeof v.contact?.email === "string" &&
     typeof v.contact?.cvUrl === "string" &&
-<<<<<<< HEAD
-    typeof v.social?.website === "string" &&
-    typeof v.social?.email === "string" &&
-=======
->>>>>>> c56ad30530253e6a87e87bac195f7471aa6393ac
     typeof v.social?.github === "string" &&
     typeof v.social?.instagram === "string" &&
     typeof v.social?.linkedin === "string" &&

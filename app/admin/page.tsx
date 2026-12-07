@@ -267,20 +267,12 @@ export default function AdminPage() {
 
           <section className="space-y-4">
             <h2 className="text-lg font-medium text-zinc-800">Social links</h2>
-<<<<<<< HEAD
-            {(["website", "email", "github", "instagram", "linkedin"] as const).map((key) => (
-=======
             {(["github", "instagram", "linkedin"] as const).map((key) => (
->>>>>>> c56ad30530253e6a87e87bac195f7471aa6393ac
               <label key={key} className="block text-sm capitalize text-zinc-600">
                 {key}
                 <input
                   className="mt-1 w-full rounded-lg border border-zinc-200 px-3 py-2"
-<<<<<<< HEAD
-                  value={config.social[key] || ""}
-=======
                   value={config.social[key]}
->>>>>>> c56ad30530253e6a87e87bac195f7471aa6393ac
                   onChange={(e) =>
                     setConfig({
                       ...config,

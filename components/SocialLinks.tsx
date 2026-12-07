@@ -1,32 +1,19 @@
 "use client";
 
 import type { ReactNode } from "react";
-<<<<<<< HEAD
-import GlobeIcon from "@/components/ui/globe-icon";
-import MailFilledIcon from "@/components/ui/mail-filled-icon";
-import { motion } from "motion/react";
-
-type SocialLinksProps = {
-  website: string;
-  email: string;
-  github?: string;
-  instagram?: string;
-  linkedin?: string;
-};
-
-const iconClass = "h-5 w-5 text-zinc-900";
-=======
-import { GitHubLight, Instagram, LinkedIn } from "@ridemountainpig/svgl-react";
+import { HiMail, HiOutlineLink } from "react-icons/hi";
+import { IoLogoInstagram } from "react-icons/io";
+import { FaTwitter } from "react-icons/fa";
 import { motion } from "motion/react";
 
 type SocialLinksProps = {
   github: string;
   instagram: string;
   linkedin: string;
+  email: string;
 };
 
-const iconClass = "h-7 w-7 text-zinc-900 drop-shadow-sm";
->>>>>>> c56ad30530253e6a87e87bac195f7471aa6393ac
+const iconClass = "h-6 w-6 text-zinc-600";
 
 function SocialIcon({
   href,
@@ -43,37 +30,29 @@ function SocialIcon({
       target="_blank"
       rel="noopener noreferrer"
       aria-label={label}
-      whileHover={{ scale: 1.12, y: -2 }}
+      whileHover={{ scale: 1.1, y: -1 }}
       whileTap={{ scale: 0.95 }}
-      className="rounded-full bg-white/80 p-3 shadow-[0_2px_16px_rgba(0,0,0,0.1)] backdrop-blur-sm transition-colors hover:bg-white"
+      className="rounded-full bg-zinc-50 p-2 shadow-sm border border-zinc-100 transition-colors hover:bg-zinc-100"
     >
       {children}
     </motion.a>
   );
 }
 
-<<<<<<< HEAD
-export function SocialLinks({ website, email, github, instagram, linkedin }: SocialLinksProps) {
+export function SocialLinks({ github, instagram, linkedin, email }: SocialLinksProps) {
   return (
-    <div className="pointer-events-auto flex items-center gap-4">
-      <SocialIcon href={website} label="Website">
-        <GlobeIcon size={20} className={iconClass} />
-      </SocialIcon>
-      <SocialIcon href={email} label="Email">
-        <MailFilledIcon size={20} className={iconClass} />
-=======
-export function SocialLinks({ github, instagram, linkedin }: SocialLinksProps) {
-  return (
-    <div className="pointer-events-auto flex items-center gap-4">
+    <div className="pointer-events-auto flex items-center gap-3">
       <SocialIcon href={github} label="GitHub">
-        <GitHubLight className={iconClass} />
+        <FaTwitter className={iconClass} />
       </SocialIcon>
       <SocialIcon href={instagram} label="Instagram">
-        <Instagram className={iconClass} />
+        <IoLogoInstagram className={iconClass} />
       </SocialIcon>
       <SocialIcon href={linkedin} label="LinkedIn">
-        <LinkedIn className={iconClass} />
->>>>>>> c56ad30530253e6a87e87bac195f7471aa6393ac
+        <HiOutlineLink className={iconClass} />
+      </SocialIcon>
+      <SocialIcon href={`mailto:${email}`} label="Email">
+        <HiMail className={iconClass} />
       </SocialIcon>
     </div>
   );
