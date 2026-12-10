@@ -37,7 +37,7 @@ export default function AdminPage() {
       ...config,
       hero: { ...config.hero, revealSeed: config.hero.revealSeed + 1 },
     });
-    setStatus("Reveal reset — click Save to apply on the home page.");
+    setStatus("Reveal reset, click Save to apply on the home page.");
   };
 
   const uploadImage = async (
@@ -59,7 +59,7 @@ export default function AdminPage() {
       } else {
         setConfig({ ...config, about: { ...config.about, badgeImage: path } });
       }
-      setStatus("Image uploaded — click Save.");
+      setStatus("Image uploaded, click Save.");
     } else {
       setStatus("Upload failed.");
     }

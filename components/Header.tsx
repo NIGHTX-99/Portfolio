@@ -41,7 +41,7 @@ export function Header() {
   return (
     <header className={`hdr${solid ? " solid" : ""}`}>
       <div className="hdr-in">
-        <Link href="/" className="logo" aria-label="Aashutosh Chaudhary — home">
+        <Link href="/" className="logo" aria-label="Aashutosh Chaudhary (home)">
           <span className="logo-mark">AC</span>
           <span className="logo-word">Aashutosh</span>
         </Link>

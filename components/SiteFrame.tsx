@@ -1,6 +1,8 @@
 import { AboutSection } from "@/components/AboutSection";
+import { Footer } from "@/components/Footer";
 import { HeroTypography } from "@/components/HeroTypography";
 import { ProcessSection } from "@/components/ProcessSection";
+import { ProjectsShowcase } from "@/components/ProjectsShowcase";
 import { RevealCanvas } from "@/components/RevealCanvas";
 import type { SiteConfig } from "@/lib/site-types";
 
@@ -36,7 +38,9 @@ const { email } = config.contact;
       </section>
 
       <AboutSection about={about} contact={config.contact} social={social} />
+      <ProjectsShowcase />
       <ProcessSection />
+      <Footer />
     </div>
   );
 }

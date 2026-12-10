@@ -21,7 +21,7 @@
     ]
   },
   "contact": {
-    "email": "hello@aashutosh.dev",
+    "email": "chaudharyashutosh102@gmail.com",
     "cvUrl": "/cv.pdf"
   },
   "social": {
@@ -32,30 +32,30 @@
   "about": {
     "greeting": "Hi, I'm",
     "highlightName": "Aashutosh",
-    "bio": "I'm a developer and designer who loves building digital products that feel effortless. I focus on clean interfaces, thoughtful motion, and experiences that solve real problems — from first sketch to shipped code.",
+    "bio": "I'm a developer and designer who loves building digital products that feel effortless. I focus on clean interfaces, thoughtful motion, and experiences that solve real problems, from first sketch to shipped code.",
     "badgeImage": "/hero/default.png",
     "experienceLeft": [
       {
         "role": "Frontend Developer",
         "organization": "Freelance / Personal Projects",
-        "period": "2024 — Present"
+        "period": "2024 – Present"
       },
       {
         "role": "UI Engineering Intern",
         "organization": "Product Studio",
-        "period": "2023 — 2024"
+        "period": "2023 – 2024"
       }
     ],
     "experienceRight": [
       {
         "role": "Open Source Contributor",
         "organization": "Community",
-        "period": "2023 — Present"
+        "period": "2023 – Present"
       },
       {
         "role": "Tech Club Lead",
         "organization": "University",
-        "period": "2022 — 2023"
+        "period": "2022 – 2023"
       }
     ]
   }

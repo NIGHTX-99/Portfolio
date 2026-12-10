@@ -51,7 +51,7 @@ export function AboutSection({ about, contact, social }: AboutSectionProps) {
               <p className="text-sm text-zinc-600 leading-relaxed max-w-none">
                 I'm a developer and designer who loves building digital products that feel effortless.
                 I focus on clean interfaces, thoughtful motion, and experiences that solve real
-                problems — from first sketch to shipped code. My approach combines strategic thinking,
+                problems, from first sketch to shipped code. My approach combines strategic thinking,
                 modern design principles, and clean engineering to ensure every detail serves a purpose,
                 delivering products that truly stand out.
               </p>

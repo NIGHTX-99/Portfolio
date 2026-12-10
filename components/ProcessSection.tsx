@@ -71,7 +71,7 @@ const PROCESS_STEPS: ProcessStep[] = [
   },
 ];
 
-const PULSE = 5; // seconds per dot loop — slow, deliberate flow
+const PULSE = 5; // seconds per dot loop, slow, deliberate flow
 const DOT_DELAY = 2.6; // wait for the line draw-in to finish
 // When (as a fraction of the loop) the dot reaches each icon center, accounting for the dot's easeInOut motion
 const PASS = [0, 0.437, 0.563, 1];
@@ -113,7 +113,7 @@ export function ProcessSection() {
             </div>
 
             <div className="relative">
-              {/* Connector line — spans only between the first and last icon centers */}
+              {/* Connector line: spans only between the first and last icon centers */}
               <div
                 className="pointer-events-none absolute top-8 hidden sm:block"
                 style={{ left: "12.5%", right: "12.5%" }}

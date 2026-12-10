@@ -8,7 +8,7 @@ import { useEffect, useRef, useState } from "react";
 // underneath. Every animation frame the sheet is repainted solid, then every
 // living "ink dot" along the cursor path is carved back out of it. Each dot
 // expands from R_START toward a random max near R_END while its alpha fades,
-// over LIFETIME ms — so the artwork flashes open under the cursor and the
+// over LIFETIME ms, so the artwork flashes open under the cursor and the
 // cover heals itself about half a second after you stop moving. Nothing is
 // ever permanently scratched off.
 // Touch devices have no cursor hover scratch interaction, so (like the reference)
@@ -17,7 +17,7 @@ const MASK = "#ffffff"; // must match the page background
 const R_START = 8; // each ink dot starts small…
 const R_END = 128; // …and expands to a per-dot random max around this
 const R_VARY = 0.45; // per-dot size randomness → lively brush-like variation
-const LIFETIME = 1800; // ms — very slow, smooth fade so users can see the whole image clearly
+const LIFETIME = 1800; // ms, very slow, smooth fade so users can see the whole image clearly
 const STAMP_STEP = 12; // distance between ink dots along the cursor path
 const MAX_STAMPS = 160; // cap on simultaneously-living ink dots
 
